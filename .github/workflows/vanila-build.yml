@@ -62,7 +62,7 @@ jobs:
           rm -f ~/gki/common/android/abi_gki_protected_exports_aarch64
           rm -f ~/gki/common/android/abi_gki_protected_exports_x86_64
 
-      - name: igonring flags
+      - name: ignoring flag
         run: |
           sed -i 's/POST_DEFCONFIG_CMDS="check_defconfig"/#POST_DEFCONFIG_CMDS="check_defconfig"/g' ~/gki/common/build.config.gki
 
@@ -83,13 +83,12 @@ jobs:
         uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: kernel-image-android12-5.10-ksu
+          name: Raw Image
           path: |
             ~/gki/out/android12-5.10/dist/Image
-            ~/gki/out/android12-5.10/dist/Image.gz
           retention-days: 14
 
-      - name: upto telegram
+      - name: up to telegram
         if: success()
         env:
           BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -97,8 +96,7 @@ jobs:
         run: |
           CAPTION="DONE!!!(/≧▽≦)/
           Kernel: android12-5.10
-          Type: Vanilla
-          Date: $(date '+%Y-%m-%d %H:%M UTC')"
+          Type: Vanilla"
 
           curl -s -X POST "https://api.telegram.org/bot${BOT_TOKEN}/sendDocument" \
             -F chat_id="${CHAT_ID}" \
