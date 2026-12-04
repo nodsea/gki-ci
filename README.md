@@ -1,3 +1,1 @@
-<img width="2639" height="1656" alt="ascii-art_inverted" src="https://github.com/user-attachments/assets/debcdc96-1550-41cd-8589-c845373cbbd2" />
-~~~~
-GKI 2.0 CI, still editing....
+<img width="2394" height="689" alt="Talulah_Elite_2" src="https://github.com/user-attachments/assets/75074e8a-561c-4ce3-b8dc-a6d8a07c489a" />
