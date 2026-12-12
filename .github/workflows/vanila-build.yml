@@ -56,7 +56,7 @@ jobs:
       - name: edit name & add .scmversion
         run: |
           cat >> ~/gki/common/arch/arm64/configs/gki_defconfig << 'EOF'
-          CONFIG_LOCALVERSION="-velebium-talulah-v0.1"
+          CONFIG_LOCALVERSION="-velebium-lopullinen-vEOL"
           EOF
           touch ~/gki/common/.scmversion
           rm -f ~/gki/common/android/abi_gki_protected_exports_aarch64
